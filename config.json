@@ -1,1 +1,15 @@
-{}
+{
+  "latest_version": "1.0.0",
+  "min_version": "1.0.0",
+  "apk_url": "",
+  "changelog": "",
+  "banner": {
+    "enabled": false,
+    "text": ""
+  },
+  "flags": {
+    "radar_enabled": false,
+    "fast_daytime_enabled": true,
+    "widget_enabled": true
+  }
+}
