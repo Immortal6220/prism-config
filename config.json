@@ -4,7 +4,7 @@
   "apk_url": "",
   "changelog": "",
   "banner": {
-    "enabled": true,
+    "enabled": false,
     "text": "ку"
   },
   "flags": {
