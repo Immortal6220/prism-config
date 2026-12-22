@@ -8,7 +8,7 @@
     "text": ""
   },
   "flags": {
-    "radar_enabled": false,
+    "radar_enabled": true,
     "fast_daytime_enabled": true,
     "widget_enabled": true
   }
