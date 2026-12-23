@@ -4,7 +4,7 @@
   "apk_url": "https://github.com/Immortal6220/prism-config/releases/download/release/app-release.apk",
   "changelog": "проверка",
   "banner": {
-    "enabled": true,
+    "enabled": false,
     "text": "хуюга"
   },
   "flags": {
