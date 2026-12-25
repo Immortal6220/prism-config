@@ -1,6 +1,6 @@
 {
-  "config_version": 29,
-  "updated_at": "2026-12-25T14:19:30Z",
+  "config_version": 30,
+  "updated_at": "2026-12-25T14:21:48Z",
   "update": {
     "latest_version": "1.0.0",
     "min_version": "1.0.0",
@@ -29,7 +29,7 @@
     "url_label": "Открыть",
     "dismissible": true,
     "tabs": [
-      "all"
+      "marks"
     ],
     "expires_at": ""
   },
