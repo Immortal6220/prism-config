@@ -1,6 +1,6 @@
 {
-  "config_version": 3,
-  "updated_at": "2026-12-25T13:37:56Z",
+  "config_version": 4,
+  "updated_at": "2026-12-25T13:38:00Z",
   "update": {
     "latest_version": "1.0.0",
     "min_version": "1.0.0",
@@ -24,7 +24,7 @@
     "id": "",
     "title": "",
     "text": "хуюга",
-    "type": "warning",
+    "type": "danger",
     "url": "",
     "url_label": "Открыть",
     "dismissible": true,
