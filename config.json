@@ -1,15 +1,82 @@
 {
-  "latest_version": "1.0.0",
-  "min_version": "1.0.0",
-  "apk_url": "https://github.com/Immortal6220/prism-config/releases/download/release/app-release.apk",
-  "changelog": "проверка",
+  "config_version": 2,
+  "updated_at": "2026-12-25T13:34:53Z",
+  "update": {
+    "latest_version": "1.0.0",
+    "min_version": "1.0.0",
+    "force": false,
+    "apk_url": "https://github.com/Immortal6220/prism-config/releases/download/release/app-release.apk",
+    "mirror_url": "",
+    "sha256": "",
+    "changelog": "проверка"
+  },
+  "maintenance": {
+    "enabled": false,
+    "title": "Технические работы",
+    "message": "Идёт обновление сервиса. Скоро всё вернётся.",
+    "eta": "",
+    "allow_offline_cache": true,
+    "button_text": "",
+    "button_url": ""
+  },
   "banner": {
     "enabled": false,
-    "text": "хуюга"
+    "id": "",
+    "title": "",
+    "text": "хуюга",
+    "type": "info",
+    "url": "",
+    "url_label": "Открыть",
+    "dismissible": true,
+    "tabs": [
+      "marks"
+    ],
+    "expires_at": ""
+  },
+  "popup": {
+    "enabled": false,
+    "id": "",
+    "title": "",
+    "message": "",
+    "button_text": "Открыть",
+    "button_url": "",
+    "dismiss_text": "Понятно",
+    "min_version": "",
+    "max_version": ""
   },
   "flags": {
     "radar_enabled": true,
     "fast_daytime_enabled": true,
-    "widget_enabled": true
+    "widget_enabled": true,
+    "pinning_enabled": true,
+    "attendance_enabled": true,
+    "calculator_enabled": true,
+    "bg_notifications_allowed": true,
+    "show_avg_in_push_enabled": true,
+    "shader_enabled": true,
+    "radar_days": 8,
+    "live_refresh_seconds": 120,
+    "day_refresh_minutes": 15,
+    "night_refresh_minutes": 60,
+    "day_start_hour": 7,
+    "day_end_hour": 22
+  },
+  "commands": {
+    "clear_schedule_cache_epoch": 0,
+    "force_relogin_epoch": 0,
+    "reset_seen_marks_epoch": 0
+  },
+  "api": {
+    "base_url": "https://dnevnik.edurb.ru/api/family/web/v1",
+    "diary_url": "https://dnevnik.edurb.ru/diary/schedules/day/"
+  },
+  "links": {
+    "telegram": "@krevlo",
+    "support_url": "",
+    "channel_url": ""
+  },
+  "defaults": {
+    "target_five": 4.5,
+    "accent_index": 0
   }
 }
