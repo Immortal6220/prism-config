@@ -1,6 +1,6 @@
 {
-  "config_version": 25,
-  "updated_at": "2026-12-25T13:45:40Z",
+  "config_version": 26,
+  "updated_at": "2026-12-25T13:49:30Z",
   "update": {
     "latest_version": "1.0.0",
     "min_version": "1.0.0",
@@ -78,5 +78,9 @@
   "defaults": {
     "target_five": 4.5,
     "accent_index": 0
+  },
+  "analytics": {
+    "enabled": true,
+    "endpoint": "https://prism-admin-bot.ilnazmullayanov18.workers.dev/ping"
   }
 }
