@@ -1,6 +1,6 @@
 {
-  "config_version": 23,
-  "updated_at": "2026-12-25T13:43:23Z",
+  "config_version": 24,
+  "updated_at": "2026-12-25T13:43:32Z",
   "update": {
     "latest_version": "1.0.0",
     "min_version": "1.0.0",
@@ -15,7 +15,7 @@
     "title": "Технические работы",
     "message": "Идёт обновление сервиса. Скоро всё вернётся.",
     "eta": "",
-    "allow_offline_cache": true,
+    "allow_offline_cache": false,
     "button_text": "",
     "button_url": ""
   },
