@@ -1,6 +1,6 @@
 {
-  "config_version": 43,
-  "updated_at": "2026-12-25T15:42:34Z",
+  "config_version": 44,
+  "updated_at": "2026-12-25T15:42:40Z",
   "update": {
     "latest_version": "1.0.0",
     "min_version": "1.0.0",
@@ -85,6 +85,16 @@
   },
   "release_history": [
     {
+      "latest_version": "1.0.0",
+      "min_version": "1.0.0",
+      "force": false,
+      "apk_url": "https://github.com/Immortal6220/prism-config/releases/download/1.0.1/app-release.apk",
+      "mirror_url": "",
+      "sha256": "",
+      "changelog": "",
+      "saved_at": "2026-12-25T15:42:34Z"
+    },
+    {
       "latest_version": "1.0.1",
       "min_version": "1.0.1",
       "force": true,
@@ -93,16 +103,6 @@
       "sha256": "",
       "changelog": "Исправление критических ошибок",
       "saved_at": "2026-12-25T15:35:28Z"
-    },
-    {
-      "latest_version": "1.0.0",
-      "min_version": "1.0.0",
-      "force": false,
-      "apk_url": "https://github.com/Immortal6220/prism-config/releases/download/1.0.1/app-release.apk",
-      "mirror_url": "",
-      "sha256": "",
-      "changelog": "",
-      "saved_at": "2026-12-25T15:34:16Z"
     }
   ],
   "latest_version": "1.0.0",
