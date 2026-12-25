@@ -1,6 +1,6 @@
 {
-  "config_version": 22,
-  "updated_at": "2026-12-25T13:42:52Z",
+  "config_version": 23,
+  "updated_at": "2026-12-25T13:43:23Z",
   "update": {
     "latest_version": "1.0.0",
     "min_version": "1.0.0",
@@ -20,7 +20,7 @@
     "button_url": ""
   },
   "banner": {
-    "enabled": true,
+    "enabled": false,
     "id": "b_1798205928",
     "title": "",
     "text": "проверка",
