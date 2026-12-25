@@ -1,6 +1,6 @@
 {
-  "config_version": 51,
-  "updated_at": "2026-12-25T19:45:40Z",
+  "config_version": 52,
+  "updated_at": "2026-12-25T19:51:44Z",
   "update": {
     "latest_version": "1.0.3",
     "min_version": "1.0.2",
@@ -53,11 +53,11 @@
     "calculator_enabled": true,
     "bg_notifications_allowed": true,
     "show_avg_in_push_enabled": true,
-    "shader_enabled": true,
+    "shader_enabled": false,
     "radar_days": 11,
-    "live_refresh_seconds": 60,
-    "day_refresh_minutes": 15,
-    "night_refresh_minutes": 60,
+    "live_refresh_seconds": 300,
+    "day_refresh_minutes": 45,
+    "night_refresh_minutes": 180,
     "day_start_hour": 7,
     "day_end_hour": 22
   },
