@@ -1,6 +1,6 @@
 {
-  "config_version": 34,
-  "updated_at": "2026-12-25T14:41:31Z",
+  "config_version": 35,
+  "updated_at": "2026-12-25T14:41:46Z",
   "update": {
     "latest_version": "1.0.1",
     "min_version": "1.0.1",
@@ -54,8 +54,8 @@
     "bg_notifications_allowed": true,
     "show_avg_in_push_enabled": true,
     "shader_enabled": true,
-    "radar_days": 14,
-    "live_refresh_seconds": 120,
+    "radar_days": 10,
+    "live_refresh_seconds": 60,
     "day_refresh_minutes": 15,
     "night_refresh_minutes": 60,
     "day_start_hour": 7,
