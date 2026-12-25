@@ -1,6 +1,6 @@
 {
-  "config_version": 30,
-  "updated_at": "2026-12-25T14:21:48Z",
+  "config_version": 31,
+  "updated_at": "2026-12-25T14:22:42Z",
   "update": {
     "latest_version": "1.0.0",
     "min_version": "1.0.0",
@@ -24,7 +24,7 @@
     "id": "b_1798205928",
     "title": "",
     "text": "проверка",
-    "type": "success",
+    "type": "info",
     "url": "",
     "url_label": "Открыть",
     "dismissible": true,
