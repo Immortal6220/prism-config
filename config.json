@@ -1,6 +1,6 @@
 {
-  "config_version": 27,
-  "updated_at": "2026-12-25T13:54:15Z",
+  "config_version": 28,
+  "updated_at": "2026-12-25T14:07:33Z",
   "update": {
     "latest_version": "1.0.0",
     "min_version": "1.0.0",
@@ -11,7 +11,7 @@
     "changelog": "проверка"
   },
   "maintenance": {
-    "enabled": true,
+    "enabled": false,
     "title": "Технические работы",
     "message": "Идёт обновление сервиса. Скоро всё вернётся.",
     "eta": "",
