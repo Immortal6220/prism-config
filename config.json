@@ -1,6 +1,6 @@
 {
-  "config_version": 54,
-  "updated_at": "2026-12-25T19:51:54Z",
+  "config_version": 55,
+  "updated_at": "2026-12-25T19:51:58Z",
   "update": {
     "latest_version": "1.0.3",
     "min_version": "1.0.2",
