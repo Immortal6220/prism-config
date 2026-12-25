@@ -1,6 +1,6 @@
 {
-  "config_version": 38,
-  "updated_at": "2026-12-25T14:47:13Z",
+  "config_version": 39,
+  "updated_at": "2026-12-25T15:28:33Z",
   "update": {
     "latest_version": "1.0.0",
     "min_version": "1.0.0",
@@ -82,5 +82,10 @@
   "analytics": {
     "enabled": true,
     "endpoint": "https://prism-admin-bot.ilnazmullayanov18.workers.dev/ping"
-  }
+  },
+  "release_history": [],
+  "latest_version": "1.0.0",
+  "min_version": "1.0.0",
+  "apk_url": "https://github.com/Immortal6220/prism-config/releases/download/1.0.1/app-release.apk",
+  "changelog": ""
 }
