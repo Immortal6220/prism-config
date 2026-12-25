@@ -1,6 +1,6 @@
 {
-  "config_version": 45,
-  "updated_at": "2026-12-25T15:42:46Z",
+  "config_version": 46,
+  "updated_at": "2026-12-25T15:43:14Z",
   "update": {
     "latest_version": "1.0.0",
     "min_version": "1.0.0",
@@ -92,7 +92,7 @@
       "mirror_url": "",
       "sha256": "",
       "changelog": "",
-      "saved_at": "2026-12-25T15:42:40Z"
+      "saved_at": "2026-12-25T15:42:46Z"
     },
     {
       "latest_version": "1.0.1",
