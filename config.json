@@ -1,13 +1,13 @@
 {
-  "config_version": 59,
-  "updated_at": "2026-12-26T16:45:15Z",
+  "config_version": 60,
+  "updated_at": "2026-12-28T17:56:50Z",
   "update": {
     "latest_version": "1.0.4",
     "min_version": "1.0.3",
     "force": false,
     "apk_url": "https://github.com/Immortal6220/prism-config/releases/download/1.0.4/Prism-1.0.4.apk",
     "mirror_url": "",
-    "sha256": "",
+    "sha256": "86677b824c9aa901532fde5ac0e8f3b63b69ca0eb5a9bf9670df4601cc096c29",
     "changelog": "Интерфейс"
   },
   "maintenance": {
