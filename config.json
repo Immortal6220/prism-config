@@ -1,14 +1,14 @@
 {
-  "config_version": 60,
-  "updated_at": "2026-12-28T17:56:50Z",
+  "config_version": 61,
+  "updated_at": "2026-12-28T17:57:34Z",
   "update": {
-    "latest_version": "1.0.4",
-    "min_version": "1.0.3",
-    "force": false,
-    "apk_url": "https://github.com/Immortal6220/prism-config/releases/download/1.0.4/Prism-1.0.4.apk",
+    "latest_version": "1.0.5",
+    "min_version": "1.0.5",
+    "force": true,
+    "apk_url": "https://github.com/Immortal6220/prism-config/releases/download/1.0.5/Prism-1.0.5.apk",
     "mirror_url": "",
     "sha256": "86677b824c9aa901532fde5ac0e8f3b63b69ca0eb5a9bf9670df4601cc096c29",
-    "changelog": "Интерфейс"
+    "changelog": "Оптимизация, Дизайн, Можно смотреть Д/З"
   },
   "maintenance": {
     "enabled": false,
@@ -85,6 +85,16 @@
   },
   "release_history": [
     {
+      "latest_version": "1.0.4",
+      "min_version": "1.0.3",
+      "force": false,
+      "apk_url": "https://github.com/Immortal6220/prism-config/releases/download/1.0.4/Prism-1.0.4.apk",
+      "mirror_url": "",
+      "sha256": "86677b824c9aa901532fde5ac0e8f3b63b69ca0eb5a9bf9670df4601cc096c29",
+      "changelog": "Интерфейс",
+      "saved_at": "2026-12-28T17:56:50Z"
+    },
+    {
       "latest_version": "1.0.3",
       "min_version": "1.0.3",
       "force": true,
@@ -135,8 +145,8 @@
       "saved_at": "2026-12-25T15:35:28Z"
     }
   ],
-  "latest_version": "1.0.4",
-  "min_version": "1.0.3",
-  "apk_url": "https://github.com/Immortal6220/prism-config/releases/download/1.0.4/Prism-1.0.4.apk",
-  "changelog": "Интерфейс"
+  "latest_version": "1.0.5",
+  "min_version": "1.0.5",
+  "apk_url": "https://github.com/Immortal6220/prism-config/releases/download/1.0.5/Prism-1.0.5.apk",
+  "changelog": "Оптимизация, Дизайн, Можно смотреть Д/З"
 }
