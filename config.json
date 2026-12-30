@@ -1,6 +1,6 @@
 {
-  "config_version": 68,
-  "updated_at": "2026-12-30T20:20:48Z",
+  "config_version": 69,
+  "updated_at": "2026-12-30T20:33:44Z",
   "update": {
     "latest_version": "1.1.0",
     "min_version": "1.1.0",
@@ -34,7 +34,7 @@
     "expires_at": ""
   },
   "popup": {
-    "enabled": true,
+    "enabled": false,
     "id": "pop_1798659856",
     "title": "Объявление",
     "message": "проверка",
